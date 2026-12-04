@@ -72,6 +72,10 @@ En **SumoSoft** desarrollamos **apps Android para celulares y Android TV / TV bo
 <td>Emulador de una agenda electrónica de bolsillo de los 90, con LCD de matriz de puntos 96×32 recreado al detalle.<br><sub>Teléfonos · memos · agenda con alarmas (suenan con la app cerrada) · calendario · hora mundial con mapa de puntos · calculadora · 13 tablas de símbolos</sub><br><sub>📱 Celular + Android TV</sub> · <b>v1.1.0</b><br><br><b>Novedades 1.1.0:</b> intro SumoSoft, alarmas con la app cerrada, mapa mundial de puntos, las 13 tablas de símbolos completas y edición lista para Google Play.<br><img src="assets/feature-agenda-90s.png" width="320"><br><img src="assets/screens/agenda-90s/v1.1.0/captura-3.png" width="330" alt="agenda-90s-hora"> <img src="assets/screens/agenda-90s/v1.1.0/captura-4.png" width="330" alt="agenda-90s-mapa"><br><img src="assets/screens/agenda-90s/v1.1.0/captura-5.png" width="330" alt="agenda-90s-agenda"> <img src="assets/screens/agenda-90s/v1.1.0/captura-7.png" width="330" alt="agenda-90s-calculadora"><br><sub>Reimplementación independiente de SumoSoft; no está afiliada ni respaldada por Casio Computer Co., Ltd. Las marcas pertenecen a sus dueños.</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><img src="assets/icon-sumomp3.png" width="80" alt="SumoMP3"><br><b>SumoMP3</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/sumomp3.html">Ver en el sitio →</a></sub></td>
+<td>Reproductor de música para el celular y la TV, pensado primero para que suene bien.<br><sub>MP3, FLAC, OGG, M4A y WAV · sin cortes (gapless) y fundido opcional · ecualizador de 10 bandas · volumen parejo (ReplayGain) · música libre de Internet Archive · navegador integrado</sub><br><sub>📱 Celular + Android TV</sub> · <b>v1.0.0</b></td>
+</tr>
+<tr>
 <td align="center" width="140"><img src="assets/icon-nacer.png" width="80" alt="Nacer"><br><b>Nacer</b></td>
 <td>🔒 Próximamente.<br><sub>Proyecto en desarrollo</sub><br><img src="assets/teaser-nacer.png" width="320"></td>
 </tr>
