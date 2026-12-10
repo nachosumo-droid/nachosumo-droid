@@ -124,6 +124,10 @@ En **SumoSoft** desarrollamos **apps Android para celulares y Android TV / TV bo
 <td>Reproductor de música para el celular y la TV, pensado primero para que suene bien.<br><sub>MP3, FLAC, OGG, M4A y WAV · sin cortes (gapless) y fundido opcional · ecualizador de 10 bandas · volumen parejo (ReplayGain) · música libre de Internet Archive · navegador integrado</sub><br><sub>📱 Celular + Android TV</sub> · <b>v1.0.0</b></td>
 </tr>
 <tr>
+<td align="center" width="140"><img src="assets/icon-sumoenvios.png" width="80" alt="SumoEnvíos"><br><b>SumoEnvíos</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/sumoenvios.html">Ver en el sitio →</a></sub></td>
+<td>Herramienta para negocios: mandá tus promos por WhatsApp a tus propios clientes desde Excel, CSV o Google Sheets.<br><sub>Filtros por cualquier columna · pausas, topes y horario para cuidar tu número · respondé BAJA · registro CSV</sub><br><sub>📱 Celular</sub> · <b>v1.0.0</b></td>
+</tr>
+<tr>
 <td align="center" width="140"><img src="assets/icon-espacio-libre.png" width="80" alt="Espacio Libre"><br><b>Espacio Libre</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/espacio-libre.html">Ver en el sitio →</a></sub></td>
 <td>Encuentra fotos duplicadas, videos pesados de WhatsApp, audios viejos y descargas olvidadas, y los borra sólo cuando vos confirmás.<br><sub>Fotos duplicadas por contenido idéntico (conserva la original) · Videos grandes de WhatsApp · Videos muy pesados</sub><br><sub>📱 Celular</sub> · <b>v1.0.4</b></td>
 </tr>
