@@ -40,6 +40,10 @@ En **SumoSoft** desarrollamos **apps Android para celulares y Android TV / TV bo
 <td>El Burako argentino en el celular: fichas grandes, colores alegres, contra la CPU o cara a cara entre dos celulares.<br><sub>🀄 Reglas completas del Burako argentino: 106 fichas, comodines y doses, muertos, canastas limpias y sucias, cierre · 🤖 Contra la CPU: Tranqui, Normal o Experta (la Experta no te regala nada) · 📱 Dos celulares por Wi-Fi (con QR) o Bluetooth, sin internet</sub><br><sub>📱 Celular</sub> · <b>v1.3.1</b></td>
 </tr>
 <tr>
+<td align="center" width="140"><img src="assets/icon-xeneize-blocks.png" width="80" alt="Xeneize Blocks"><br><b>Xeneize Blocks</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/xeneize-blocks.html">Ver en el sitio →</a></sub></td>
+<td>Bloques que caen, azul y oro, en 3D o 2D clásico: la hinchada festeja cada nivel con bombos, redoblantes y cánticos.<br><sub>🧊 3D o 2D clásico · 🥁 Tribuna de hinchitas que crece por nivel · 🎶 Música 8 bits propia y cánticos originales · 🏆 Récords y partida guardada · 🚫 Sin publicidad</sub><br><sub>📱 Celular + Android TV</sub> · <b>v1.0.0</b></td>
+</tr>
+<tr>
 <td align="center" width="140"><img src="assets/icon-sumoradio.png" width="80" alt="SumoRadio"><br><b>SumoRadio</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/sumoradio.html">Ver en el sitio →</a></sub></td>
 <td>Radio por internet para el celular y la TV: primero las radios de tu ciudad y tu provincia, después las más escuchadas del país. Sigue sonando en segundo plano, guarda favoritas y trae el despertador «Buen día» con la radio, el clima y las noticias del día.<br><sub>Primero las radios de tu ciudad y tu provincia · Después las más escuchadas del país (Argentina u otro) · Ubicación con tu permiso, aproximada por internet, o elegida a mano</sub><br><sub>📱 Celular + Android TV</sub> · <b>v1.0.3</b></td>
 </tr>
