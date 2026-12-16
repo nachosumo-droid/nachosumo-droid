@@ -128,6 +128,10 @@ En **SumoSoft** desarrollamos **apps Android para celulares y Android TV / TV bo
 <td>Herramienta para negocios: mandá tus promos por WhatsApp a tus propios clientes desde Excel, CSV o Google Sheets.<br><sub>Filtros por cualquier columna · pausas, topes y horario para cuidar tu número · respondé BAJA · registro CSV</sub><br><sub>📱 Celular</sub> · <b>v1.0.0</b></td>
 </tr>
 <tr>
+<td align="center" width="140"><img src="assets/icon-sumonivel.png" width="80" alt="SumoNivel"><br><b>SumoNivel</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/sumonivel.html">Ver en el sitio →</a></sub></td>
+<td>Nivel de burbuja digital y mediciones con la cámara.<br><sub>Superficie y barra · calibración · distancia, altura, ángulo y área con ARCore · guardar con foto · historial · linterna</sub><br><sub>📱 Celular</sub> · <b>v1.0.0</b></td>
+</tr>
+<tr>
 <td align="center" width="140"><img src="assets/icon-espacio-libre.png" width="80" alt="Espacio Libre"><br><b>Espacio Libre</b><br><sub><a href="https://nachosumo-droid.github.io/apps/apps/espacio-libre.html">Ver en el sitio →</a></sub></td>
 <td>Encuentra fotos duplicadas, videos pesados de WhatsApp, audios viejos y descargas olvidadas, y los borra sólo cuando vos confirmás.<br><sub>Fotos duplicadas por contenido idéntico (conserva la original) · Videos grandes de WhatsApp · Videos muy pesados</sub><br><sub>📱 Celular</sub> · <b>v1.0.4</b></td>
 </tr>
